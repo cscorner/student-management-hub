@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A comprehensive SaaS Student Management System featuring analytics, attendance, grade books, report generation, user management, and robust security settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
